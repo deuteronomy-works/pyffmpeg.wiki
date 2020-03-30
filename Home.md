@@ -33,7 +33,7 @@ ff = FFmpeg()
 ff.options("-i /path/to/video.mp4 -vf scale -1:720 /path/to/video_hd.mp4")
 ```
 
-avoiding the ```ffmpeg``` command and the ```overwrite``` command also.
+avoiding the ```ffmpeg``` command and the [overwrite](https://github.com/deuteronomy-works/pyffmpeg/wiki#overwrite-default-is-set-to-true) command also.
 
 ## Advanced Usage
 ```python
