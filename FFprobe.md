@@ -72,4 +72,4 @@ NB: The above bytes output is just for illustration
 
 `bitrate` -
 
-`metadata` - all the metadata info. Use this to access all the metadata of all the various streams. More [here]
+`metadata` - all the metadata info. Use this to access all the metadata of all the various streams. More on metadata [here]('https://github.com/deuteronomy-works/pyffmpeg/wiki/Metadata')
