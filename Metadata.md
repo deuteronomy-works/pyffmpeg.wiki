@@ -6,7 +6,8 @@ meta = ff.metadata
 ```
 
 Metadata variable contains two mainstream information.
-1 - Index 0: For the output streams
+
+1 - Index 0: For the output streams<br/>
 2 - Index 1 or -1: For the input stream
 
 So to access the input stream metadata you can do
@@ -22,7 +23,8 @@ artist_name = ff.metadata[-1]['artist']
 
 ## Output metadata
 The output metadata mostly contains two streams also;
-1 - Index 0: Contains the main stream, for a video input this contains the video, and for an audio input this contains the audio
+
+1 - Index 0: Contains the main stream, for a video input this contains the video, and for an audio input this contains the audio<br/>
 2 - Index 1: Contains the second stream if available, for a video input this contains the audio, and for an audio input this contains possibly the album art.
 
 ```python
