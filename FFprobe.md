@@ -72,8 +72,4 @@ NB: The above bytes output is just for illustration
 
 `bitrate` -
 
-`start` -
-
-`type` - 
-
-`metadata` - all the metadata info
+`metadata` - all the metadata info. Use this to access all the metadata of all the various streams. More [here]
