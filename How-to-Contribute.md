@@ -1,6 +1,14 @@
 ## Contributing Guidelines
 
-Please check out contributing guidelines [here](https://docs.github.com/articles/github-community-guidelines)
+There are many ways in which you can participate in this project, for example:
+
+* [Submit bugs and feature requests](https://github.com/deuteronomy-works/pyffmpeg/issues), and help us verify as they are checked in
+* Review [source code changes](https://github.com/deuteronomy-works/pyffmpeg)
+* Review the [documentation](https://github.com/deuteronomy-works/pyffmpeg/wiki) and make pull requests for anything from typos to additional and new content
+
+If you are interested in fixing issues and contributing directly to the code base, 
+please check out contributing guidelines [here](https://docs.github.com/articles/github-community-guidelines) 
+ and then,
 
 * Fork the project.
 * Switch to the branch that has the name of the OS you are using (i.e., build-darwin: MacOS, build-linux: Linux, build-windows: Windows).
