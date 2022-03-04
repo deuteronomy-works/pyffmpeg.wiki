@@ -64,10 +64,10 @@ NB: The above bytes output is just for illustration.
 
 ## Values
 
-`duration` -
+`duration` - The duration of the audio/video file.
 
-`fps` -
+`fps` - The frames per second of video file.
 
-`bitrate` -
+`bitrate` - The bitrate of the video/file file.
 
-`metadata` - all the metadata info. Use this to access all the metadata of all the various streams. More on metadata [here]("https://github.com/deuteronomy-works/pyffmpeg/wiki/Metadata")
+`metadata` - All the metadata info. Use this to access all the metadata of all the various streams. More on metadata [here]("https://github.com/deuteronomy-works/pyffmpeg/wiki/Metadata")
