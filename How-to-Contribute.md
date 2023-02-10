@@ -16,7 +16,7 @@ please check out contributing guidelines [here](https://docs.github.com/articles
 * Copy the file outside the repo directory, becuase you will change directory away from your build-`os` branch. So copy it somewhere, to say *your desktop*.
 * Now Switch branch to the `develop` branch and create a new branch with `develop` branch as it's base branch.
 * After making your changes send the pull request to the `develop` branch.
-* After your pull request has been merged, delete your new branch. Switch to the develop branch and fetch upstream, then create a new branch out of the develop branch again.
+* After your pull request has been merged, switch to the develop branch and fetch upstream.
 
 ## Testing
 Always test your code while working with
@@ -32,3 +32,12 @@ for FFprobe test.
 When you are done, test using pytest
 
 ```pytest -v```
+
+## Release
+* Create a new release for all three os-based branches. The name of the release must be in the form: `vx.x.x.xx-os_name`. For example: `v2.4.2.15-windows`. The oses are:
+* * darwin
+* * windows
+* * linux
+* Create a new release for the master branch also. The name of the release must be in the form: `vx.x.x.xx`. For example `v2.4.2.15`.
+
+
