@@ -10,6 +10,21 @@ If you are interested in fixing issues and contributing directly to the code bas
 please check out contributing guidelines [here](https://docs.github.com/articles/github-community-guidelines) 
  and then,
 
+---
+ ### New way
+
+* Fork the project.
+* Switch to the branch that has the name of the OS you are using (i.e., build-darwin: MacOS, build-linux: Linux, build-windows: Windows).
+* Navigate to `pyffmpeg/pyffmpeg/static/bin/` on your computer then go to the folder with your OS name and then copy that `.py` file. (i.e., `darwin/darwin.py`: MacOS, `linux/linux.py`: Linux, `win32/win32.py`: Windows).
+* Run `python local_t_est.py`. This will create the ffmpeg executable on your machine
+* Now Switch branch to the `develop` branch. You can use this branch to write your own code or you can create a new branch with `develop` branch as it's base branch.
+* After making your changes send the pull request to the `develop` branch of the `deauteronomy-works` repository.
+* Wait for your code to be merged.
+
+---
+### Old way
+
+
 * Fork the project.
 * Switch to the branch that has the name of the OS you are using (i.e., build-darwin: MacOS, build-linux: Linux, build-windows: Windows).
 * Navigate to `pyffmpeg/pyffmpeg/static/bin/` on your computer then go to the folder with your OS name and then copy that `.py` file. (i.e., `darwin/darwin.py`: MacOS, `linux/linux.py`: Linux, `win32/win32.py`: Windows).
@@ -17,7 +32,7 @@ please check out contributing guidelines [here](https://docs.github.com/articles
 * Now Switch branch to the `develop` branch and create a new branch with `develop` branch as it's base branch.
 * After making your changes send the pull request to the `develop` branch.
 * After your pull request has been merged, switch to the develop branch and fetch upstream.
-
+---
 ## Testing
 Always test your code while working with
 
