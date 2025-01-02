@@ -49,7 +49,7 @@ When you are done, test using pytest
 ```pytest -v```
 
 ## Release
-* Create a new release for all three os-based branches. The name of the release must be in the form: `vx.x.x.xx-os_name`. For example: `v2.4.2.15-windows`. The oses are:
+* Create a new release for all the *three os-based branches*. The name of the release must be in the form: `vx.x.x.xx-os_name`. For example: `v2.4.2.15-windows`. The oses are:
 * * darwin
 * * windows
 * * linux
