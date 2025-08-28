@@ -1,7 +1,7 @@
 ## Handle Progress
 *NB: For now progress only works with audio files*
 * self.report_progress - This should be set to True.
-* self.onProgressChanged - This should be set to a name of a function
+* self.onProgressChanged - This should be set to a function that you will write.
 eg.
 ```python
 def handle_progress(progress):
