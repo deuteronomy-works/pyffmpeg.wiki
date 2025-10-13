@@ -1,6 +1,32 @@
 # Functions
 
-### \_\_init\_\_:
+
+### run()
+
+### input(
+            self, *inputs,
+            map: List[str] | None = None,
+            rate: int = 0)
+
+### output(*outputs)
+
+### bitrate(value: int, specifier: str = "")
+
+### aspect_ratio(value: str, map: str)
+
+### filter(value: str, specifier: str = "")
+
+### force()
+
+### channels(value: int, specifier: str, map: str)
+
+### rate(value: int = 24, specifier: str= "", map: str = "")
+
+### codec(value: str = 'copy', specifier: str = "")
+
+### disable(value: str)
+
+### map(value: str)
 
 ### convert:
 
