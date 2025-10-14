@@ -4,10 +4,7 @@
 ### run()
 This method is called for every chain method you call. `convert`, `options` are not chain commands and hence don't require you call this `run`.
 
-### input(
-            self, *inputs,
-            map: List[str] | None = None,
-            rate: int = 0)
+### input(*inputs, map, rate)
 You can set multiple files. You should include a map when you set multiple files.
 ```
 ff.input(input_file, inp2, map=['0:v', '1:0']).output(out).run()
