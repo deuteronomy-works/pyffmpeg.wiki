@@ -1,5 +1,4 @@
-# Functions
-
+# Methods
 
 ### run()
 This method is called for every chain method you call. `convert`, `options` are not chain commands and hence don't require you call this `run`.
