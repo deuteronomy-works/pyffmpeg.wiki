@@ -7,8 +7,22 @@
             self, *inputs,
             map: List[str] | None = None,
             rate: int = 0)
+You can set multiple files. You should include a map when you set multiple files.
+```
+ff.input(input_file, inp2, map=['0:v', '1:0']).output(out).run()
+```
+In the above we are selecting the video stream of the first input file `0` and using the first stream of the second file `1`.
 
 ### output(*outputs)
+
+### clip(start, end)
+Make subclib
+
+### duration(duration)
+Set duration
+```
+ff.input(input_file).duration(10).output(out).run()
+```
 
 ### bitrate(value: int, specifier: str = "")
 
