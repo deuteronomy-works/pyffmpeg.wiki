@@ -2,6 +2,7 @@
 
 
 ### run()
+This method is called for every chain method you call. `convert`, `options` are not chain commands and hence don't require you call this `run`.
 
 ### input(
             self, *inputs,
@@ -17,6 +18,10 @@ In the above we are selecting the video stream of the first input file `0` and u
 
 ### clip(start, end)
 Make subclib
+```
+ff.input(input_file).clip(5, 100).output(out).run()
+```
+The start and end time can be specified in int, float or as a timestamp ('10:01:05')
 
 ### duration(duration)
 Set duration
